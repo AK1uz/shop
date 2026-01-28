@@ -1,0 +1,8 @@
+{
+  "name": "EliteCommerce Pro",
+  "description": "A high-end, feature-rich e-commerce platform with a dynamic admin panel, theme customization, and AI-powered product assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
